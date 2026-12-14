@@ -9,7 +9,7 @@ Checks:
   - sitemap.xml has exactly one entry per real HTML file (byte-exact parity)
   - llms.txt links all resolve to real files
   - footer sibling cross-links (Pet Zone SD, Masterscaper, Apistogrammarama,
-    Flowerhorn Hobby) present on every page
+    Flowerhorn Hobby, Got Kok?, Fish & Coffee) present on every page
   - author byline ("Pet Zone SD Team") present on hub/article pages
     (home is exempt by design: WebSite+publisher pattern)
   - meta title/description length warnings (informational only)
@@ -30,6 +30,8 @@ SIBLINGS = [
     "masterscaper.com",
     "apistogrammarama.com",
     "flowerhornhobby.com",
+    "gotkok.com",
+    "fishandcoffee.com",
 ]
 
 AUTHOR_EXEMPT = {"index.html"}  # homepage: WebSite+publisher, no author box
