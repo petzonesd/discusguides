@@ -30,7 +30,7 @@
         "url": "https://www.discusguides.com/care/common-diseases.html",
         "author": { "@type": "Organization", "name": "Pet Zone SD Team" },
         "datePublished": "2026-09-27",
-        "dateModified": "2026-12-21"
+        "dateModified": "2026-12-23"
     }
     </script>
     <script type="application/ld+json">
@@ -107,6 +107,11 @@
                 "@type": "Question",
                 "name": "Why are my 2-4 week old discus fry suddenly dying even with good water and feeding?",
                 "acceptedAnswer": { "@type": "Answer", "text": "That age-specific pattern — the batch going off food, turning dark, and dying at a high rate while older juveniles from the same spawn barely lose any fish — matches suspected Cryptobia iubilans, a flagellate protozoan that causes granulomatous gastritis rather than the head-pitting of hole-in-the-head. Confirming it needs a gastric wet mount and ideally an acid-fast stain to rule out Mycobacterium, since the two look alike under a basic microscope. Be cautious about a cure: no medication has been shown to reliably clear it once established, so a long quarantine on breeding stock and strict hygiene between tanks matter more here than any single treatment." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can a fish disease actually spread to a person? What is \"fish tank granuloma\"?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes, in one specific and well-documented case: Mycobacterium marinum and related bacteria — the same organisms behind the untreatable wasting disease covered above — can enter through a cut or scrape exposed to tank water and cause a slow-growing skin lesion in people, sometimes called fish tank granuloma or fish handler's disease. It can take three weeks to nine months to show up, which is why the aquarium connection is often missed. Gloves for tank maintenance and keeping open wounds out of tank water are the practical precautions; anyone immunocompromised should be more cautious still, and a persistent, unexplained skin sore is worth mentioning to a doctor." }
             }
         ]
     }
@@ -143,7 +148,7 @@
             "@type": "WebPage",
             "name": "Common Diseases & Health Issues \u2014 Discus Care",
             "url": "https://www.discusguides.com/care/common-diseases.html",
-            "dateModified": "2026-12-21",
+            "dateModified": "2026-12-23",
             "isPartOf": {
                     "@type": "WebSite",
                     "name": "Discus Guides",
@@ -273,11 +278,21 @@
         <h2>Granulomatous Gastritis (Suspected Cryptobia) — Sudden Juvenile Die-Offs</h2>
         <p><strong>Symptoms:</strong> This one is specific to very young fry, roughly two to four weeks past free-swimming: the batch goes off food, turns noticeably dark, produces excess body mucus, and some individuals lie on their side for a week or more before either recovering or dying. Published case data from a US discus breeding operation put mortality in that age window at 70% or higher, while fish past about two months old from the same outbreak showed only limited losses — age at onset is the single biggest factor in how bad it gets.</p>
         <p><strong>Cause:</strong> A gut-dwelling flagellate protozoan, <em>Cryptobia iubilans</em> — a close relative of the <em>Hexamita</em>/<em>Spironucleus</em> organisms usually blamed for hole-in-the-head above, but a different organism causing a different lesion. Instead of pitting the head and lateral line, it burrows into the stomach lining and triggers granulomatous gastritis (clusters of granulomas in the stomach wall), occasionally spreading to the liver, kidney, or eye in severe cases. It's been recovered from discus specifically at more than one US breeding operation, and a necropsy survey of outwardly healthy cichlids at one public aquarium found it in nearly every fish sampled — meaning a line can carry it silently for a long time before crowding, poor sanitation, or stress tips a batch into a visible outbreak.</p>
-        <p><strong>Fix:</strong> Treat any field diagnosis as presumptive, not confirmed — a gastric wet mount showing granulomas is the practical first step, but the granulomas this organism causes are indistinguishable under a basic microscope from the granulomas caused by <em>Mycobacterium</em> (fish tuberculosis), and confirming <em>Cryptobia</em> specifically needs electron microscopy that's out of reach for a home diagnosis. Asking a fish-health vet for an acid-fast stain to rule out <em>Mycobacterium</em> before you treat is worth doing, since the fixes for the two are completely different and <em>Mycobacterium</em> carries its own zoonotic handling precautions. On treatment itself, be realistic: no medication has been shown to reliably clear <em>Cryptobia</em> once established, since the organism can shelter inside macrophage cells that most drugs can't reach — some commercial breeders report sulfadimethoxine blunting mortality without eliminating the infection, and metronidazole (the usual HITH-adjacent go-to) targets the related but distinct <em>Spironucleus</em>/<em>Hexamita</em>, not this organism. That makes prevention the real lever: a genuinely long quarantine (closer to 60 days for new breeding stock, not the standard two-to-four-week minimum), prompt removal of any carcass before tankmates can ingest infected tissue, and not sharing nets or siphons between tanks.</p>
+        <p><strong>Fix:</strong> Treat any field diagnosis as presumptive, not confirmed — a gastric wet mount showing granulomas is the practical first step, but the granulomas this organism causes are indistinguishable under a basic microscope from the granulomas caused by <a href="#mycobacteriosis"><em>Mycobacterium</em> (fish tuberculosis)</a>, and confirming <em>Cryptobia</em> specifically needs electron microscopy that's out of reach for a home diagnosis. Asking a fish-health vet for an acid-fast stain to rule out <em>Mycobacterium</em> before you treat is worth doing, since the fixes for the two are completely different and <em>Mycobacterium</em> carries its own zoonotic handling precautions, <a href="#mycobacteriosis">covered separately below</a>. On treatment itself, be realistic: no medication has been shown to reliably clear <em>Cryptobia</em> once established, since the organism can shelter inside macrophage cells that most drugs can't reach — some commercial breeders report sulfadimethoxine blunting mortality without eliminating the infection, and metronidazole (the usual HITH-adjacent go-to) targets the related but distinct <em>Spironucleus</em>/<em>Hexamita</em>, not this organism. That makes prevention the real lever: a genuinely long quarantine (closer to 60 days for new breeding stock, not the standard two-to-four-week minimum), prompt removal of any carcass before tankmates can ingest infected tissue, and not sharing nets or siphons between tanks.</p>
 
         <div class="callout">
             <strong>Don't confuse this with hole-in-the-head</strong>
             <p style="margin: 0;">Both trace back to related flagellate protozoa, but the presentation is different: HITH is slow head/lateral-line pitting in adults that responds to metronidazole plus better husbandry, while suspected <em>Cryptobia</em> gastritis is sudden, severe fry/juvenile mortality with no drug shown to reliably clear it. Don't assume a HITH treatment course will fix a juvenile die-off, or vice versa.</p>
+        </div>
+
+        <h2 id="mycobacteriosis">Mycobacteriosis ("Fish TB") — The Diagnosis You Don't Want to Confirm</h2>
+        <p><strong>Symptoms:</strong> Chronic, slow wasting that continues despite a normal or even eager appetite, sometimes alongside scale loss, open skin ulcers, spinal curvature, or a swollen belly from fluid buildup (ascites). Internally, affected fish typically show an enlarged spleen, kidney, or liver dotted with small gray-white nodules — granulomas, the same lesion the suspected <em>Cryptobia</em> gastritis above produces, which is exactly why the two can't be told apart without a lab test. A fish can carry the infection for months with no outward sign at all before symptoms appear.</p>
+        <p><strong>Cause:</strong> <em>Mycobacterium marinum</em>, <em>M. fortuitum</em>, <em>M. chelonae</em>, and related slow-growing, acid-fast bacteria — sometimes still called "fish tuberculosis" in older hobby writing, though fish-health pathologists consider that name misleading, since it isn't the same organism or disease process as human TB. Fish pick it up through direct contact with an infected tankmate's skin, gill, or gut lesions, or by eating contaminated tissue, including a dead tankmate's carcass — one more reason prompt carcass removal, mentioned above for <em>Cryptobia</em>, matters against more than one disease at once. Vertical transmission from parent to egg is well documented in livebearing fish; whether the same holds for discus specifically hasn't been established either way.</p>
+        <p><strong>Fix:</strong> Be realistic about what diagnosis and treatment can actually do here. Confirming it requires a lethal biopsy — acid-fast staining and culture, which can take up to 30 days to grow out <em>M. marinum</em> — so there's no way to test a living fish and still have it back in the tank afterward. Once confirmed, the standard fish-health guidance is blunt: mycobacterial infections in aquarium fish should be considered non-treatable. Antibiotics can suppress visible signs for a while, but symptoms reliably return once the course ends, because the bacteria shelter inside cells that most drugs can't fully reach. For a confirmed case, humane euthanasia followed by full tank and equipment disinfection is the standard recommendation rather than an extended treatment attempt — diluted bleach alone is only moderately effective against this organism, with Lysol, sodium chlorite, or 50-70% ethanol doing a more reliable job. A strict minimum 30-day quarantine on every new fish, covered next, is the one practical lever an aquarist actually has against introducing it in the first place.</p>
+
+        <div class="callout">
+            <strong>Human health note</strong>
+            <p style="margin: 0;">The same bacteria can infect people through a cut or scrape exposed to tank water or an infected fish, producing a slow-healing skin lesion sometimes called "fish tank granuloma" or "fish handler's disease." Symptoms can take anywhere from three weeks to nine months to appear after exposure, which is exactly why the connection to aquarium work is so easy to miss. Wear gloves for tank cleaning and fish handling, and keep any open cut or scrape away from tank water until it's fully healed. Anyone immunocompromised should be especially cautious, and a persistent, unexplained skin lesion is worth mentioning to a doctor alongside "I keep an aquarium."</p>
         </div>
 
         <h2>Quarantine: The Single Best Prevention</h2>
@@ -355,6 +370,10 @@
                 <h3>Why are my 2-4 week old discus fry suddenly dying even with good water and feeding?</h3>
                 <p>That age-specific pattern — the batch going off food, turning dark, and dying at a high rate while older juveniles from the same spawn barely lose any fish — matches suspected <em>Cryptobia iubilans</em>, a flagellate protozoan that causes granulomatous gastritis rather than the head-pitting of hole-in-the-head. Confirming it needs a gastric wet mount and ideally an acid-fast stain to rule out <em>Mycobacterium</em>, since the two look alike under a basic microscope. Be cautious about a cure: no medication has been shown to reliably clear it once established, so a long quarantine on breeding stock and strict hygiene between tanks matter more here than any single treatment.</p>
             </div>
+            <div class="faq-item">
+                <h3>Can a fish disease actually spread to a person? What is "fish tank granuloma"?</h3>
+                <p>Yes, in one specific and well-documented case: <em>Mycobacterium marinum</em> and related bacteria — the same organisms behind the untreatable wasting disease <a href="#mycobacteriosis">above</a> — can enter through a cut or scrape exposed to tank water and cause a slow-growing skin lesion in people, sometimes called fish tank granuloma or fish handler's disease. It can take three weeks to nine months to show up, which is why the aquarium connection is often missed. Gloves for tank maintenance and keeping open wounds out of tank water are the practical precautions; anyone immunocompromised should be more cautious still, and a persistent, unexplained skin sore is worth mentioning to a doctor.</p>
+            </div>
         </section>
         <div class="callout" style="margin-top: 2rem;">
             <strong>About Pet Zone SD Team</strong>
@@ -376,6 +395,7 @@
                 <li><a href="https://masterscaper.com" target="_blank" rel="noopener">Masterscaper</a></li>
                 <li><a href="https://apistogrammarama.com" target="_blank" rel="noopener">Apistogrammarama</a></li>
                 <li><a href="https://flowerhornhobby.com" target="_blank" rel="noopener">Flowerhorn Hobby</a></li>
+                <li><a href="https://aquascapesupply.co" target="_blank" rel="noopener">Aquascape Supply</a></li>
                 <li><a href="https://gotkok.com/" target="_blank" rel="noopener">Got Kok?</a></li>
                 <li><a href="https://fishandcoffee.com/" target="_blank" rel="noopener">Fish &amp; Coffee</a></li>
             </ul>
