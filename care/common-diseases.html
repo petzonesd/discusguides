@@ -30,7 +30,7 @@
         "url": "https://www.discusguides.com/care/common-diseases.html",
         "author": { "@type": "Organization", "name": "Pet Zone SD Team" },
         "datePublished": "2026-09-27",
-        "dateModified": "2026-12-23"
+        "dateModified": "2026-12-24"
     }
     </script>
     <script type="application/ld+json">
@@ -112,6 +112,11 @@
                 "@type": "Question",
                 "name": "Can a fish disease actually spread to a person? What is \"fish tank granuloma\"?",
                 "acceptedAnswer": { "@type": "Answer", "text": "Yes, in one specific and well-documented case: Mycobacterium marinum and related bacteria — the same organisms behind the untreatable wasting disease covered above — can enter through a cut or scrape exposed to tank water and cause a slow-growing skin lesion in people, sometimes called fish tank granuloma or fish handler's disease. It can take three weeks to nine months to show up, which is why the aquarium connection is often missed. Gloves for tank maintenance and keeping open wounds out of tank water are the practical precautions; anyone immunocompromised should be more cautious still, and a persistent, unexplained skin sore is worth mentioning to a doctor." }
+            },
+            {
+                "@type": "Question",
+                "name": "My discus has heavy gill mucus and fast breathing, but praziquantel isn't helping — what else could it be?",
+                "acceptedAnswer": { "@type": "Answer", "text": "If flukes have genuinely been ruled out under a microscope, consider Acanthamoeba amoebic gill disease, a cause only confirmed in discus by a 2024 study. It produces similar-looking gill symptoms through a completely different mechanism and responds poorly to standard antiparasitic and antibacterial treatment — in that study only chloramine-T had any measurable effect, and even that didn't fully clear the infection. A fish-health vet consult is worth the cost before cycling through more treatments on a guess." }
             }
         ]
     }
@@ -148,7 +153,7 @@
             "@type": "WebPage",
             "name": "Common Diseases & Health Issues \u2014 Discus Care",
             "url": "https://www.discusguides.com/care/common-diseases.html",
-            "dateModified": "2026-12-23",
+            "dateModified": "2026-12-24",
             "isPartOf": {
                     "@type": "WebSite",
                     "name": "Discus Guides",
@@ -265,6 +270,16 @@
         <p><strong>Cause:</strong> Monogeneans — <em>Gyrodactylus</em> (skin flukes) and <em>Dactylogyrus</em> (gill flukes), tiny single-host worms under 2mm long that anchor into skin or gill tissue with hooked rear ends. Nearly every discus carries some background level of flukes without issue; they turn into a visible problem under stress, overcrowding, or poor water quality, and freshly imported or wild-caught fish — exactly the fish quarantine exists to screen — are the most common source of a heavier load reaching your tank. <em>Gyrodactylus</em> reproduces fast enough to double its numbers in about 24 hours once conditions favor it, so a mild case can escalate within days.</p>
         <p><strong>Fix:</strong> Praziquantel, dosed in the water and ideally in food too, is the standard treatment — but plan on a full two-to-three-week course rather than a single dose, since praziquantel rarely clears every fluke on the first pass and gill mucus can shield parasites from the medication. A brief salt bath (roughly 3%, thirty seconds to a few minutes, fish returned to clean water at the first sign of distress) helps as a supplementary step for individual fish. Treating without addressing the underlying stress or water quality tends to see the infestation return. A properly sized <a href="/care/tank-setup.html">UV sterilizer</a> can help knock down the free-swimming stage going forward, though it's a supplement to treatment and quarantine, not a replacement for either.</p>
 
+        <h2 id="amoebic-gill-disease">Amoebic Gill Disease (Acanthamoeba) — When Gill Flukes Aren't the Culprit</h2>
+        <p><strong>Symptoms:</strong> Lethargy, loss of appetite, a visibly faster gill-cover (opercular) beat, and heavy mucus production spreading across the gills, skin, and caudal fin — a presentation close enough to gill flukes above that the two are genuinely hard to tell apart without a microscope. In one documented farmed-discus outbreak, monthly mortality reached as high as 70% once established, with surviving fish often showing dulled, washed-out coloration alongside the breathing changes.</p>
+        <p><strong>Cause:</strong> Free-living amoebae, confirmed by gene sequencing as the <em>Acanthamoeba</em> T4 genotype, colonizing the gill epithelium and producing the kind of lesions — lamellar thickening, fused gill filaments, and small fluid-filled pockets between lamellae — seen in "nodular gill disease" in other farmed freshwater fish. A 2024 study, the first molecular confirmation of this organism in discus specifically, found it across multiple commercial <em>Symphysodon aequifasciatus</em> farms with no bacteria, fungi, or worms recovered alongside it in the affected fish. That makes it worth considering specifically when a gill problem doesn't respond to a fluke or bacterial treatment, though it's still a newly documented condition in this species, not one with an established hobby-level treatment protocol yet.</p>
+        <p><strong>Fix:</strong> Treat with real caution here. In the study, salt baths, formalin, metronidazole, and several antibiotics all performed poorly or not at all against it, and only chloramine-T (dosed at roughly 0.01g per liter, every other day) measurably reduced mortality — without fully clearing the infection. That's a meaningfully more limited toolkit than the praziquantel course that reliably clears flukes, which is exactly why ruling out flukes under a microscope first — rather than assuming any gill problem must be flukes — matters before cycling through treatments that won't touch this organism. Given how recently this was documented and how little field experience with it exists outside that one study, a fish-health vet or diagnostic lab consult is worth the cost before guessing, and strict quarantine on new farm-direct stock remains the only prevention anyone can currently point to with real confidence.</p>
+
+        <div class="callout">
+            <strong>Don't assume gill symptoms always mean flukes</strong>
+            <p style="margin: 0;">Rapid gill-cover movement and heavy mucus can come from either monogenean flukes or, as documented more recently, <em>Acanthamoeba</em> amoebae — two very different organisms needing two very different treatments. A fish that isn't improving on a full praziquantel course is a reasonable candidate for the amoeba cause above, not a sign to simply extend or repeat the fluke treatment.</p>
+        </div>
+
         <h2>Internal Worms (Camallanus)</h2>
         <p><strong>Symptoms:</strong> Thin, reddish-brown worms up to about 2cm long protruding directly from the vent — sometimes retracting when the fish is disturbed, which can make them easy to miss on a quick look. Weight loss and stringy, pale feces can appear even in fish with no worms currently visible, since not every infected fish shows one at the same time.</p>
         <p><strong>Cause:</strong> Camallanus is a nematode most often introduced through live foods like tubifex worms and bloodworms, or via an unquarantined new fish. It's highly contagious tank-to-tank once established, and larvae can persist in substrate for weeks after visible worms are gone.</p>
@@ -373,6 +388,10 @@
             <div class="faq-item">
                 <h3>Can a fish disease actually spread to a person? What is "fish tank granuloma"?</h3>
                 <p>Yes, in one specific and well-documented case: <em>Mycobacterium marinum</em> and related bacteria — the same organisms behind the untreatable wasting disease <a href="#mycobacteriosis">above</a> — can enter through a cut or scrape exposed to tank water and cause a slow-growing skin lesion in people, sometimes called fish tank granuloma or fish handler's disease. It can take three weeks to nine months to show up, which is why the aquarium connection is often missed. Gloves for tank maintenance and keeping open wounds out of tank water are the practical precautions; anyone immunocompromised should be more cautious still, and a persistent, unexplained skin sore is worth mentioning to a doctor.</p>
+            </div>
+            <div class="faq-item">
+                <h3>My discus has heavy gill mucus and fast breathing, but praziquantel isn't helping — what else could it be?</h3>
+                <p>If flukes have genuinely been ruled out under a microscope, consider <a href="#amoebic-gill-disease"><em>Acanthamoeba</em> amoebic gill disease</a>, a cause only confirmed in discus by a 2024 study. It produces similar-looking gill symptoms through a completely different mechanism and responds poorly to standard antiparasitic and antibacterial treatment — in that study only chloramine-T had any measurable effect, and even that didn't fully clear the infection. A fish-health vet consult is worth the cost before cycling through more treatments on a guess.</p>
             </div>
         </section>
         <div class="callout" style="margin-top: 2rem;">
